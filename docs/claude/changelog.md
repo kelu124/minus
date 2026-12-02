@@ -8,9 +8,11 @@ the sha.
 
 ## Pending
 
-- 2026-12-02  (pending)  README: photo of the built minus v1.1 (board 3), docs/images/20261119_224557.jpg, under the v1.2 render
+- (none)
 
 ## Committed
+
+- 2026-12-02  c5bec39  README: photo of the built minus v1.1 (board 3), docs/images/20261119_224557.jpg, under the v1.2 render
 
 - 2026-11-23  7fb31a0  memory 0023 (envbp sim vs firmware, repo rules), 0018 → rev 0.3a, TODO/DONE, session 14 log
 
