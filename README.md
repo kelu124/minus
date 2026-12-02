@@ -24,6 +24,11 @@ experiment with (coded excitation, on-device DSP, add-on boards). See [`docs/int
 pulser and gain-mux pull resistors, the DACOUT1 → RP GPIO26 trace, and an SAO add-on header (J3). Pin headers (J3 included) and SMA bodies
 are left out of the render.*
 
+![minus v1.1 (board 3), assembled, on the bench](docs/images/20261119_224557.jpg)
+
+*The built minus v1.1 (board 3) on 2026-11-19: USB-C on the left, TX (RF1) and RX (RF23) U.FL pigtails on the right.
+The v1.1 silkscreen carries the project QR code where v1.2 has the OSHWA mark.*
+
 ## What it is (at a glance)
 
 - **Two MCUs:** a Raspberry Pi **RP2354A** (USB-C console, pulse timing via PIO, gain mux,

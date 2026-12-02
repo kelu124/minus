@@ -8,7 +8,7 @@ the sha.
 
 ## Pending
 
-- (none)
+- 2026-12-02  (pending)  README: photo of the built minus v1.1 (board 3), docs/images/20261119_224557.jpg, under the v1.2 render
 
 ## Committed
 
