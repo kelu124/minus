@@ -8,7 +8,9 @@ the sha.
 
 ## Pending
 
-- (none)
+- 2026-12-15  TODO_HARDWARE.md: closed items moved to a DONE section (U3, R69–R73, DACOUT1→GPIO26, J3, SPI link); open items re-checked against the PCB/DRC
+
+- 2026-12-15  hardware v1.2: R71/R72/R73 10 kΩ → 4.7 kΩ (C105871, same as R2/R25) in schematic, PCB and BOM, JLC outputs re-exported by the owner; proposals for the RP→PIC clock and E6 in TODO_HARDWARE.md
 
 ## Committed
 

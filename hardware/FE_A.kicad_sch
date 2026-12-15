@@ -6784,7 +6784,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10KΩ"
+		(property "Value" "RC0402FR-074K7L"
 			(at 231.394 89.154 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6806,7 +6806,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_10KR-1002-1_C25744.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_4-7KR-4701-1_C105871.html"
 			(at 223.52 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -6817,7 +6817,7 @@
 				)
 			)
 		)
-		(property "Description" "10KΩ (1002) ±1%"
+		(property "Description" "4.7k"
 			(at 233.68 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -6828,7 +6828,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "YAGEO(国巨)"
 			(at 220.98 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -6839,7 +6839,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1002TCE"
+		(property "MPN" "RC0402FR-074K7L"
 			(at 218.44 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -6850,7 +6850,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C25744"
+		(property "LCSC Part" "C105871"
 			(at 215.9 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -7019,7 +7019,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10KΩ"
+		(property "Value" "RC0402FR-074K7L"
 			(at 241.554 89.154 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7041,7 +7041,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_10KR-1002-1_C25744.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_4-7KR-4701-1_C105871.html"
 			(at 233.68 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -7052,7 +7052,7 @@
 				)
 			)
 		)
-		(property "Description" "10KΩ (1002) ±1%"
+		(property "Description" "4.7k"
 			(at 243.84 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -7063,7 +7063,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "YAGEO(国巨)"
 			(at 231.14 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -7074,7 +7074,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1002TCE"
+		(property "MPN" "RC0402FR-074K7L"
 			(at 228.6 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -7085,7 +7085,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C25744"
+		(property "LCSC Part" "C105871"
 			(at 226.06 91.44 0)
 			(hide yes)
 			(show_name no)

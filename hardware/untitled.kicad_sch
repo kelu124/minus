@@ -4476,7 +4476,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10KΩ"
+		(property "Value" "RC0402FR-074K7L"
 			(at 58.42 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4498,7 +4498,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_10KR-1002-1_C25744.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_4-7KR-4701-1_C105871.html"
 			(at 66.04 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -4509,7 +4509,7 @@
 				)
 			)
 		)
-		(property "Description" "10KΩ (1002) ±1%"
+		(property "Description" "4.7k"
 			(at 55.88 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -4520,7 +4520,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "YAGEO(国巨)"
 			(at 68.58 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -4531,7 +4531,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1002TCE"
+		(property "MPN" "RC0402FR-074K7L"
 			(at 71.12 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -4542,7 +4542,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C25744"
+		(property "LCSC Part" "C105871"
 			(at 73.66 59.69 0)
 			(hide yes)
 			(show_name no)
