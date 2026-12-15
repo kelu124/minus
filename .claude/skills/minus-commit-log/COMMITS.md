@@ -6,6 +6,7 @@ Maintained by the `minus-commit-log` skill on every commit; audit with
 
 | Date | Commit | Subject | Why / what it enabled |
 |------|--------|---------|------------------------|
+| 2026-12-15 | `0991170` | hardware v1.2: R71/R72/R73 4.7 kΩ, JLC outputs re-exported; TODO_HARDWARE DONE section | Pull-downs under the RP2350 E9 limit with a part already in the BOM; open hardware list is current before the order. |
 | 2026-11-20 | `80e997e` | hardware+docs: OSHWA certification FR000032 | Mark + UID on the board, README/datasheet cite the certification; licence box matches LICENSE.md. |
 | 2026-11-20 | `822de4d` | docs: changelog — record d39fe5d under Committed | Bookkeeping. |
 | 2026-11-20 | `d39fe5d` | docs(README): drop Tag-Connect/J1 programmer and MPLAB X step | README matched board v1.1 (no ICSP header; RP flashes the PIC). |
