@@ -8,10 +8,11 @@ the sha.
 
 ## Pending
 
-- README: badges at the top, mirroring kelu124/pic0rick (OSHWA, licenses, site build, release, contact links)
+- (none)
 
 ## Committed
 
+- 2026-12-16  3c1693e  README: badges at the top, mirroring kelu124/pic0rick (OSHWA, licenses, site build, release, contact links)
 - 2026-12-15  0991170  TODO_HARDWARE.md: closed items moved to a DONE section (U3, R69–R73, DACOUT1→GPIO26, J3, SPI link); open items re-checked against the PCB/DRC
 
 - 2026-12-15  0991170  hardware v1.2: R71/R72/R73 10 kΩ → 4.7 kΩ (C105871, same as R2/R25) in schematic, PCB and BOM, JLC outputs re-exported by the owner; proposals for the RP→PIC clock and E6 in TODO_HARDWARE.md
