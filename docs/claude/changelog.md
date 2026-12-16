@@ -8,7 +8,7 @@ the sha.
 
 ## Pending
 
-- (none)
+- README: badges at the top, mirroring kelu124/pic0rick (OSHWA, licenses, site build, release, contact links)
 
 ## Committed
 

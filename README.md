@@ -1,5 +1,21 @@
 # minus
 
+[![OSHWA FR000032](https://img.shields.io/badge/OSHW-FR000032-blue.svg)](https://certification.oshwa.org/fr000032.html)
+[![Hardware license: TAPR OHL](https://img.shields.io/badge/hardware-TAPR--OHL--1.0-blue.svg)](https://github.com/kelu124/minus/blob/main/LICENSES/TAPR-OHL-1.0.txt)
+[![Software license: GPL v3+](https://img.shields.io/badge/software-GPL--3.0--or--later-blue.svg)](https://www.gnu.org/licenses/gpl-3.0.html)
+[![Docs license: CC BY-SA 4.0](https://img.shields.io/badge/docs-CC--BY--SA--4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
+
+[![Site build](https://github.com/kelu124/minus/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/kelu124/minus/actions/workflows/pages.yml)
+[![Latest release](https://img.shields.io/github/v/release/kelu124/minus?label=release)](https://github.com/kelu124/minus/releases/latest)
+![GitHub last commit](https://img.shields.io/github/last-commit/kelu124/minus)
+
+[![Website: un0rick.cc](https://img.shields.io/badge/website-un0rick.cc-green.svg)](https://un0rick.cc)
+[![Documentation](https://img.shields.io/badge/documentation-minus-green.svg)](https://un0rick.cc/minus)
+[![Email: kelu@un0rick.cc](https://img.shields.io/badge/email-kelu%40un0rick.cc-informational.svg)](mailto:kelu@un0rick.cc)
+[![un0rick.cc Matrix](https://img.shields.io/badge/un0rick.cc-Matrix-black.svg?logo=matrix)](https://matrix.to/#/!dEbJSiragnEvzVBdUa:matrix.org?via=matrix.org)
+[![OSII Matrix](https://img.shields.io/badge/OSII-Matrix-black.svg?logo=matrix)](https://matrix.to/#/#osii-ultrasound:matrix.org)
+[![Buy on Tindie](https://img.shields.io/badge/Tindie-store-17aeb9.svg)](https://www.tindie.com/stores/kelu124/)
+
 **A minimal, single-channel, low-cost, open-source ultrasound pulse-echo platform —
 built as a conference-workshop badge.**
 
