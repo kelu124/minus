@@ -8,7 +8,7 @@ the sha.
 
 ## Pending
 
-- (none)
+- 2026-12-20  hardware: 3D renders regenerated from the 2026-12-20 v1.2 PCB
 
 ## Committed
 

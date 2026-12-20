@@ -24,6 +24,7 @@ has been built or tested yet.
   Also on In1 since the 2026-11-22 routing: `RP_GPIO26` (26.2 mm) and `Transducer` (4.6 mm).
 - **[should] DRC:** the two silkscreen QR codes cause all 17 remaining clearance errors (DRC 2026-12-15) — keep one, on a clear area.
   Delete the dangling stubs on OA2OUT, PIC32_ADC, AVDD; enlarge the C5 reference text.
+- **[nice] Front silkscreen text:** says "PIC32 + rp2350b", the fitted RP is an RP2354A (seen 2026-12-20).
 - **[nice] J3 silkscreen:** the "3.3V" label touches the pin-1 corner of the outline (cosmetic).
 
 ## Signal chain
