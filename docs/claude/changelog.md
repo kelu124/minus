@@ -8,7 +8,7 @@ the sha.
 
 ## Pending
 
-- (none)
+- log: session 17 — live viewer question, no code change
 
 ## Committed
 
