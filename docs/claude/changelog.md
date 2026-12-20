@@ -8,7 +8,7 @@ the sha.
 
 ## Pending
 
-- (none)
+- 2026-12-20  hardware v1.2: silkscreen text rp2354A, white panel on the back (owner), outputs re-exported, renders regenerated
 
 ## Committed
 

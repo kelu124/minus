@@ -36145,6 +36145,18 @@
 		(uuid "48b650ab-e29c-4b97-a2ae-ca9df24a3666")
 	)
 	(gr_rect
+		(start 75.2 86.9)
+		(end 150.5 123.7)
+		(radius 2)
+		(stroke
+			(width 0.3)
+			(type dot)
+		)
+		(fill yes)
+		(layer "B.SilkS")
+		(uuid "bd58b5a6-8e99-458a-84e3-7d59944b2709")
+	)
+	(gr_rect
 		(start 72.2 78.01)
 		(end 157.8 131.99)
 		(radius 5)
@@ -36233,7 +36245,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "> minUS v1.2\npulse-echo for all\nPIC32 + rp2350b"
+	(gr_text "> minUS v1.2\npulse-echo for all\nPIC32 + rp2354A"
 		(at 114.5 86.5 0)
 		(layer "F.SilkS")
 		(uuid "1ea9b776-945a-439d-a2f9-971c2cb8fa85")

@@ -8,6 +8,7 @@
   C6363889. Sourcing not decided.
 - **Swapped (owner approved):** U3 MIC4427YMM C152165 → C144222 (`-TR`, 88 in stock); U6 AP2112K-3.3TRG1 C51118 → C23380830 (84181).
   Same footprints. JLC outputs re-exported by the owner 2026-12-20 17:47 and checked: BOM has both numbers, copper unchanged.
+- **Latest export 2026-12-20 17:59** (front text "rp2354A", white panel on the back): checked against the saved PCB, only silkscreen changed.
 - **Recommended, not decided:** move the In1 tracks off the GND plane first; order ~5 boards for validation before any volume.
 - **Before ordering:** re-check stock; check U3/U6 pin 1 in the JLC placement preview.
 - **How to apply:** stock is per LCSC number, so a 0 may only mean another listing of the same MPN has the stock: search by MPN too.
