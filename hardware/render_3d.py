@@ -2,11 +2,13 @@
 """Render top / bottom / angled 3D views of a minUS board with kicad-cli.
 
 Usage:  python3 hardware/render_3d.py hardware [--quick]
-        python3 hardware/render_3d.py hardware --spin [--frames N] [--quick]
+        python3 hardware/render_3d.py hardware --spin [--frames N] [--fps F] [--max-mb M] [--quick]
 
 Writes <board>/minUS_F.png, minUS_B.png, minUS_angled.png.
 --spin writes <board>/minUS_spin.gif instead: the board tilted 45 deg, turning
-once about its own normal (N frames, default 72 = 5 deg/frame, 800x600, 20 fps).
+once about its own normal (N frames, default 60 = 6 deg/frame, 10 fps = 6 s/turn).
+Frames are rendered at 800x600, then the GIF is scaled down (from 520 px wide, 128 colours, no dither)
+until it is under --max-mb (default 2).
 The design file is never modified: a patched copy goes to a temp dir.
 
 What the patch does (see docs/claude/memory for the why):
@@ -93,7 +95,7 @@ def patch_footprint(m):
     return m.group(0).replace(body, MODEL_RE.sub(remap, body))
 
 
-def spin(board, p2, env, quality, frames):
+def spin(board, p2, env, quality, frames, fps, max_mb):
     """Render `frames` views turning about the board normal, assemble a looping GIF."""
     tmp = os.path.dirname(p2)
     def one(i):
@@ -111,10 +113,19 @@ def spin(board, p2, env, quality, frames):
     gif = os.path.join(board, "minUS_spin.gif")
     pat = os.path.join(tmp, "f%03d.png")
     pal = os.path.join(tmp, "pal.png")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", "20", "-i", pat,
-                    "-vf", "palettegen=stats_mode=full", pal], check=True)
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", "20", "-i", pat, "-i", pal,
-                    "-lavfi", "paletteuse=dither=sierra2_4a", "-loop", "0", gif], check=True)
+    width = 520
+    while True:
+        sc = f"scale={width}:-1:flags=lanczos"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(fps), "-i", pat,
+                        "-vf", f"{sc},palettegen=max_colors=128:stats_mode=full", pal], check=True)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(fps), "-i", pat, "-i", pal,
+                        "-lavfi", f"[0]{sc}[x];[x][1]paletteuse=dither=none:diff_mode=rectangle",
+                        "-loop", "0", gif], check=True)
+        mb = os.path.getsize(gif) / 1e6
+        print(f"  {width} px wide: {mb:.2f} MB")
+        if mb < max_mb or width <= 320:
+            break
+        width = int(width * 0.95) // 2 * 2
     shutil.rmtree(tmp, ignore_errors=True)
     print("ok   " + gif)
 
@@ -130,8 +141,9 @@ def main():
     open(p2, "w").write(t)
     env = dict(os.environ, KICAD10_3DMODEL_DIR=KM)
     if "--spin" in sys.argv:
-        frames = int(sys.argv[sys.argv.index("--frames") + 1]) if "--frames" in sys.argv else 72
-        return spin(board, p2, env, "basic" if quick else "high", frames)
+        arg = lambda k, d: type(d)(sys.argv[sys.argv.index(k) + 1]) if k in sys.argv else d
+        return spin(board, p2, env, "basic" if quick else "high",
+                    arg("--frames", 60), arg("--fps", 10), arg("--max-mb", 2.0))
     common = ["-w", "2000", "-h", "1500", "--background", "opaque", "--floor",
               "--quality", "basic" if quick else "high"]
     views = {

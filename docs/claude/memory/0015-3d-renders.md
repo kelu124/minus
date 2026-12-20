@@ -30,3 +30,6 @@ Rendered as-is, the board shows bare pads only.
 
 - 2026-12-20: `--spin [--frames N]` writes `hardware/minUS_spin.gif` (board tilted 45°, one turn about its normal, 72 frames ×
   800×600 high quality, ffmpeg palette, 20 fps). `--rotate -45,0,z` = spin about the board normal. ≈ 9 min 20 s, 5.8 MB.
+- 2026-12-21: spin defaults changed (owner: slower, < 2 MB): 60 frames at 10 fps = 6 s/turn, 128 colours, no dither, auto-shrink
+  from 520 px until under `--max-mb` (2) → 444 px, 1.91 MB. Size is set by PCB detail (~40 kB/frame at 520 px, 128 colours), not
+  the background; 64 colours washes out the ICs.
