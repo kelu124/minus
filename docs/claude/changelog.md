@@ -8,9 +8,11 @@ the sha.
 
 ## Pending
 
-- 2026-12-20  hardware v1.2: U3 → C144222, U6 → C23380830 (JLC stock), outputs re-exported by the owner; memory 0024 (order readiness), session 16 log
+- (none)
 
 ## Committed
+
+- 2026-12-20  56c7c58  hardware v1.2: U3 → C144222, U6 → C23380830 (JLC stock), outputs re-exported by the owner; memory 0024 (order readiness), session 16 log
 
 - 2026-12-16  3c1693e  README: badges at the top, mirroring kelu124/pic0rick (OSHWA, licenses, site build, release, contact links)
 - 2026-12-15  0991170  TODO_HARDWARE.md: closed items moved to a DONE section (U3, R69–R73, DACOUT1→GPIO26, J3, SPI link); open items re-checked against the PCB/DRC
