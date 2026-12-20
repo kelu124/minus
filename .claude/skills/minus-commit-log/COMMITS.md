@@ -6,6 +6,7 @@ Maintained by the `minus-commit-log` skill on every commit; audit with
 
 | Date | Commit | Subject | Why / what it enabled |
 |------|--------|---------|------------------------|
+| 2026-12-20 | `8046f5a` | memory: 0015 — silkscreen clipping in renders, how to check a JLC export against the PCB | Next export can be checked the same way. |
 | 2026-12-20 | `5b17e4b` | hardware v1.2: silkscreen text rp2354A, white panel on the back (owner), outputs re-exported, renders regenerated | Printed chip name matches the fitted part; outputs and images match the PCB. |
 | 2026-12-20 | `a89b4da` | hardware: 3D renders regenerated from the 2026-12-20 v1.2 PCB | README and site image match the exported v1.2 design. |
 | 2026-12-20 | `56c7c58` | hardware v1.2: U3/U6 LCSC numbers for JLC stock, outputs re-exported; memory 0024 | U3 and U6 can be assembled by JLC; what still blocks the order (PIC, SMA) is recorded. |

@@ -8,9 +8,11 @@ the sha.
 
 ## Pending
 
-- 2026-12-20  memory: 0015 — silkscreen clipping in renders, how to check a JLC export against the PCB
+- (none)
 
 ## Committed
+
+- 2026-12-20  8046f5a  memory: 0015 — silkscreen clipping in renders, how to check a JLC export against the PCB
 
 - 2026-12-20  5b17e4b  hardware v1.2: silkscreen text rp2354A, white panel on the back (owner), outputs re-exported, renders regenerated
 
