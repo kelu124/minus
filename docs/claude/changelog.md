@@ -8,7 +8,7 @@ the sha.
 
 ## Pending
 
-- (none)
+- 2026-12-20  memory: 0015 — silkscreen clipping in renders, how to check a JLC export against the PCB
 
 ## Committed
 

@@ -23,3 +23,7 @@ Rendered as-is, the board shows bare pads only.
   (stock `PinHeader_2x03_P2.54mm_Vertical`) is omitted like the other 2×N headers (owner, after one render with it shown). The
   `hardware/` renders show the v1.2 design; `datasheet/figures/minUS_*.png` stay the v1.1 renders (the datasheet documents
   the built v1.1 board) — do not copy new renders there until the datasheet moves to v1.2. Full render ≈ 2 min 40 s.
+
+- 2026-12-20: `kicad-cli pcb render` does not clip silkscreen at mask openings, so ink can look printed over pads (back panel vs USBC1 in
+  `minUS_B.png`). Judge it on the Gerbers: the JLC export clips it. To check an export against the saved PCB, plot with `kicad-cli pcb export
+  gerbers --subtract-soldermask --use-drill-file-origin` and compare the sorted `X…` lines with those in `production/minUS.zip`.
