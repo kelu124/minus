@@ -2,8 +2,11 @@
 """Render top / bottom / angled 3D views of a minUS board with kicad-cli.
 
 Usage:  python3 hardware/render_3d.py hardware [--quick]
+        python3 hardware/render_3d.py hardware --spin [--frames N] [--quick]
 
 Writes <board>/minUS_F.png, minUS_B.png, minUS_angled.png.
+--spin writes <board>/minUS_spin.gif instead: the board tilted 45 deg, turning
+once about its own normal (N frames, default 72 = 5 deg/frame, 800x600, 20 fps).
 The design file is never modified: a patched copy goes to a temp dir.
 
 What the patch does (see docs/claude/memory for the why):
@@ -15,7 +18,8 @@ What the patch does (see docs/claude/memory for the why):
   * Always OMIT models of the 2xN pin headers (EasyEDA and stock KiCad, e.g. J3 SAO) / IDC box
     header and the SMA edge connectors (owner preference, 2026-11-11, J3 added 2026-11-22).
 """
-import os, re, subprocess, sys, tempfile
+import os, re, shutil, subprocess, sys, tempfile
+from concurrent.futures import ThreadPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 EASY = os.path.join(HERE, "3dmodels", "EasyEDA")
@@ -89,6 +93,32 @@ def patch_footprint(m):
     return m.group(0).replace(body, MODEL_RE.sub(remap, body))
 
 
+def spin(board, p2, env, quality, frames):
+    """Render `frames` views turning about the board normal, assemble a looping GIF."""
+    tmp = os.path.dirname(p2)
+    def one(i):
+        z = 360.0 * i / frames
+        out = os.path.join(tmp, f"f{i:03d}.png")
+        r = subprocess.run(["kicad-cli", "pcb", "render", "-o", out, "-w", "800", "-h", "600",
+                            "--background", "opaque", "--floor", "--quality", quality,
+                            "--side", "top", "--perspective", "--rotate", f"-45,0,{z:g}", "--zoom", "0.8", p2],
+                           env=env, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        return r.returncode
+    with ThreadPoolExecutor(2) as ex:      # kicad-cli is multithreaded already
+        rc = list(ex.map(one, range(frames)))
+    if any(rc):
+        print(f"FAIL {sum(1 for r in rc if r)} frame(s)"); sys.exit(1)
+    gif = os.path.join(board, "minUS_spin.gif")
+    pat = os.path.join(tmp, "f%03d.png")
+    pal = os.path.join(tmp, "pal.png")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", "20", "-i", pat,
+                    "-vf", "palettegen=stats_mode=full", pal], check=True)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", "20", "-i", pat, "-i", pal,
+                    "-lavfi", "paletteuse=dither=sierra2_4a", "-loop", "0", gif], check=True)
+    shutil.rmtree(tmp, ignore_errors=True)
+    print("ok   " + gif)
+
+
 def main():
     board = os.path.abspath(sys.argv[1])
     quick = "--quick" in sys.argv
@@ -99,6 +129,9 @@ def main():
     p2 = os.path.join(tmp, "minUS.kicad_pcb")
     open(p2, "w").write(t)
     env = dict(os.environ, KICAD10_3DMODEL_DIR=KM)
+    if "--spin" in sys.argv:
+        frames = int(sys.argv[sys.argv.index("--frames") + 1]) if "--frames" in sys.argv else 72
+        return spin(board, p2, env, "basic" if quick else "high", frames)
     common = ["-w", "2000", "-h", "1500", "--background", "opaque", "--floor",
               "--quality", "basic" if quick else "high"]
     views = {

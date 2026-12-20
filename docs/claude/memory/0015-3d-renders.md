@@ -27,3 +27,6 @@ Rendered as-is, the board shows bare pads only.
 - 2026-12-20: `kicad-cli pcb render` does not clip silkscreen at mask openings, so ink can look printed over pads (back panel vs USBC1 in
   `minUS_B.png`). Judge it on the Gerbers: the JLC export clips it. To check an export against the saved PCB, plot with `kicad-cli pcb export
   gerbers --subtract-soldermask --use-drill-file-origin` and compare the sorted `X…` lines with those in `production/minUS.zip`.
+
+- 2026-12-20: `--spin [--frames N]` writes `hardware/minUS_spin.gif` (board tilted 45°, one turn about its normal, 72 frames ×
+  800×600 high quality, ffmpeg palette, 20 fps). `--rotate -45,0,z` = spin about the board normal. ≈ 9 min 20 s, 5.8 MB.

@@ -8,7 +8,7 @@ the sha.
 
 ## Pending
 
-- (none)
+- 2026-12-20  (this)  hardware: render_3d.py --spin → minUS_spin.gif (angled board turning on itself); session 18 log, memory 0015
 
 ## Committed
 
