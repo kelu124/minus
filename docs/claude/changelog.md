@@ -8,9 +8,11 @@ the sha.
 
 ## Pending
 
-- log: session 17 — live viewer question, no code change
+- (none)
 
 ## Committed
+
+- 2026-12-20  5de76a1  log: session 17 — live viewer question, no code change
 
 - 2026-12-20  8046f5a  memory: 0015 — silkscreen clipping in renders, how to check a JLC export against the PCB
 
