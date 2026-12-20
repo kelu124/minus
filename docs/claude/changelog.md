@@ -8,9 +8,11 @@ the sha.
 
 ## Pending
 
-- 2026-12-20  hardware: 3D renders regenerated from the 2026-12-20 v1.2 PCB
+- (none)
 
 ## Committed
+
+- 2026-12-20  a89b4da  hardware: 3D renders regenerated from the 2026-12-20 v1.2 PCB
 
 - 2026-12-20  56c7c58  hardware v1.2: U3 → C144222, U6 → C23380830 (JLC stock), outputs re-exported by the owner; memory 0024 (order readiness), session 16 log
 

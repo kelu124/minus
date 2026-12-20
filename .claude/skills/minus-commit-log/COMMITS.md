@@ -6,6 +6,7 @@ Maintained by the `minus-commit-log` skill on every commit; audit with
 
 | Date | Commit | Subject | Why / what it enabled |
 |------|--------|---------|------------------------|
+| 2026-12-20 | `a89b4da` | hardware: 3D renders regenerated from the 2026-12-20 v1.2 PCB | README and site image match the exported v1.2 design. |
 | 2026-12-20 | `56c7c58` | hardware v1.2: U3/U6 LCSC numbers for JLC stock, outputs re-exported; memory 0024 | U3 and U6 can be assembled by JLC; what still blocks the order (PIC, SMA) is recorded. |
 | 2026-12-15 | `0991170` | hardware v1.2: R71/R72/R73 4.7 kΩ, JLC outputs re-exported; TODO_HARDWARE DONE section | Pull-downs under the RP2350 E9 limit with a part already in the BOM; open hardware list is current before the order. |
 | 2026-11-20 | `80e997e` | hardware+docs: OSHWA certification FR000032 | Mark + UID on the board, README/datasheet cite the certification; licence box matches LICENSE.md. |
