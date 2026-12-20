@@ -5,6 +5,9 @@ When an item is finished, move it to [`DONE.md`](DONE.md) with the date.
 
 ## Now
 
+- **RESUME HERE (2026-12-20, session 16): v1.2 order** (memory 0024). JLC outputs are current. Next: (a) source U9 (PIC, JLC stock 0) and the
+  SMAs RF3/RF22 (0); (b) owner decides whether to move the In1 tracks off the GND plane first (then re-export); (c) re-check stock and
+  U3/U6 orientation in the JLC preview. Bench work: the 2026-11-22 list below still applies.
 - **2026-11-23 (session 14, offline, no board):** notebook 05 (envbp simulated on `envbp.npz`: 56.5 dB sim vs 56.0 dB PIC
   echo/floor, ~66 dB full range) + datasheet rev 0.3a. Firmware unchanged (rp 1.1.9 / pic 1.1.6); the 2026-11-22 next steps below still apply.
 - **RESUME HERE (2026-11-22 afternoon, session 13): rp 1.1.9 / pic 1.1.6, proto 15 on board 3, transducer connected.**

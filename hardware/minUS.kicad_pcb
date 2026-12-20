@@ -4590,7 +4590,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Low-Dropout-Regulators-LDO_DIODES_AP2112K-3-3TRG1_AP2112K-3-3TRG1_C51118.html"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C23380830.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4612,7 +4612,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C51118"
+		(property "LCSC Part" "C23380830"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -30200,7 +30200,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C152165.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C144222.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -30222,7 +30222,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C152165"
+		(property "LCSC Part" "C144222"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36033,16 +36033,6 @@
 		)
 	)
 	(gr_line
-		(start 0 80.192502)
-		(end 156.25 80.192502)
-		(stroke
-			(width 0.3)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "0670363b-e60c-4bca-a878-be46288ea190")
-	)
-	(gr_line
 		(start 74 80.192501)
 		(end 74 122.75)
 		(stroke
@@ -36051,6 +36041,16 @@
 		)
 		(layer "F.SilkS")
 		(uuid "73284f34-c190-485f-9681-58a1cd641174")
+	)
+	(gr_line
+		(start 74 80.192501)
+		(end 156.25 80.192502)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0670363b-e60c-4bca-a878-be46288ea190")
 	)
 	(gr_line
 		(start 74 122.75)

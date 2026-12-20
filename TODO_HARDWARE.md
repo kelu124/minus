@@ -14,8 +14,10 @@ has been built or tested yet.
 
 ## Before the next order
 
-- **[must] U3 stock:** check live stock of MIC4427YMM (LCSC C152165) at order time (13 on 2026-10-24); fallback
-  TC4427AEOA713 (C20551, SOIC-8, footprint change). The part change itself is in DONE.
+- **[must] Part stock (JLC, 2026-12-20):** U9 PIC32AK1216GC41048-I/PT (C46545915) **0** and SMA RF3/RF22 (C6363889) **0** → source
+  elsewhere, pre-order or hand-solder. U3 is now MIC4427YMM-TR (C144222, 88 in stock; C152165 had 6), U6 now C23380830 (84181; C51118
+  had 0): schematic + PCB done 2026-12-20, JLC outputs re-exported (owner) and checked the same day. Re-check stock at order time. U3 fallback:
+  TC4427AEOA713 (C20551, SOIC-8, footprint change).
 - **[should] In1 GND plane slots (review 2026-11-21, re-checked 2026-12-15):** `TRANSDUCER` (R69 → H10, 22.5 mm) and `+3V3_DVDD` (R70 feed,
   18.5 mm, crossed by SPI_CLK/CS/MOSI on F.Cu) are routed on In1.Cu, a solid GND plane → move to B.Cu. Also remove the two
   0.1 mm In1 stubs on Net-(U9-RP38/PWM4L/RC5) near (107.5, 93.6).

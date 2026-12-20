@@ -14040,7 +14040,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Low-Dropout-Regulators-LDO_DIODES_AP2112K-3-3TRG1_AP2112K-3-3TRG1_C51118.html"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C23380830.pdf"
 			(at 125.73 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -14084,7 +14084,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C51118"
+		(property "LCSC Part" "C23380830"
 			(at 125.73 148.59 0)
 			(hide yes)
 			(show_name no)
