@@ -12,6 +12,8 @@ the sha.
 
 ## Committed
 
+- 2026-12-22  9ad0172  README: show the spin GIF of the v1.2 render, link the stills
+
 - 2026-12-21  7e82ce5  hardware: slower spin GIF under 2 MB (60 frames, 10 fps, 444 px, 1.91 MB); render_3d.py --fps/--max-mb
 
 - 2026-12-20  660973b  hardware: render_3d.py --spin → minUS_spin.gif (angled board turning on itself); session 18 log, memory 0015
