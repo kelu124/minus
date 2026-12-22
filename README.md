@@ -34,9 +34,10 @@ experiment with (coded excitation, on-device DSP, add-on boards). See [`docs/int
 > (2026-11-20); the mark and UID are on the front silkscreen.
 > Non-clinical, for **research / education / NDT** only; not a medical device.
 
-![minUS v1.2 design (render)](hardware/minUS_angled.png)
+![minUS v1.2 design (render, turning)](hardware/minUS_spin.gif)
 
-*Render of the v1.2 design in [`hardware/`](hardware/). Compared with the built v1.1 (board 3), it adds a TX↔RX 0 Ω link,
+*Render of the v1.2 design in [`hardware/`](hardware/) (stills: [angled](hardware/minUS_angled.png), [top](hardware/minUS_F.png),
+[bottom](hardware/minUS_B.png); regenerate with `python3 hardware/render_3d.py hardware [--spin]`). Compared with the built v1.1 (board 3), it adds a TX↔RX 0 Ω link,
 pulser and gain-mux pull resistors, the DACOUT1 → RP GPIO26 trace, and an SAO add-on header (J3). Pin headers (J3 included) and SMA bodies
 are left out of the render.*
 
