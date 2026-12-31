@@ -27,12 +27,15 @@ experiment with (coded excitation, on-device DSP, add-on boards). See [`docs/int
 
 > ⚠️ **Status: working prototype (minus v1.1, board 3).** Pulse-echo, the
 > switchable RX gain, the fixed-pattern correction and the RGB LED work on the bench, and the
-> [datasheet rev 0.3](datasheet/minus-datasheet.pdf) gives measured figures, errata, the on-PIC processing
+> [datasheet rev 0.4](datasheet/minus-datasheet.pdf) gives measured figures, errata, the on-PIC processing
 > (envelopes step by step, band-pass envelope `envbp`) and the test transducer (Annex A). Firmware RP2354A **1.1.9**, PIC32AK **1.1.6**, link protocol **15** (capture payload over SPI; on-PIC time of flight, envelope, band-pass envelope, oversampling; time-gain steps; live viewer `python3 -m minus.live`).
+> **The next board, v1.2, is designed but not built or tested yet**; `hardware/` and the datasheet describe it, and every
+> measured figure comes from v1.1 (changes: datasheet section "Changes from v1.1 to v1.2").
 > Source: <https://github.com/kelu124/minus>.
 > **OSHWA-certified open source hardware, UID [FR000032](https://certification.oshwa.org/fr000032.html)**
-> (2026-11-20); the mark and UID are on the front silkscreen.
-> Non-clinical, for **research / education / NDT** only; not a medical device.
+> (2026-11-20); the mark and UID are on the v1.2 front silkscreen.
+> Non-clinical, for **research / education / NDT** only; not a medical device. The probe is not electrically isolated and the
+> acoustic output has not been measured: **read [`SAFETY.md`](SAFETY.md) before using it on a person.**
 
 ![minUS v1.2 design (render, turning)](hardware/minUS_spin.gif)
 
@@ -51,10 +54,11 @@ The v1.1 silkscreen carries the project QR code where v1.2 has the OSHWA mark.*
 - **Two MCUs:** a Raspberry Pi **RP2354A** (USB-C console, pulse timing via PIO, gain mux,
   LP5562 RGB LED over I²C, ICSP programmer for the PIC) and a Microchip **PIC32AK1216GC41048** (on-chip
   ADCs and op amps: captures the A-line, 4095 samples at up to ~25 Msps).
-- **Front end:** TC4427/MIC4427-driven 3-level pulser → protected RX (10 nF DC block, BAV99 clamp) →
+- **Front end:** MIC4427-driven 3-level pulser → protected RX (10 nF DC block, BAV99 clamp) →
   24 dB LNA (BGA2817, nominal) + 9-step switchable 0–42.5 dB op-amp gain (two on-chip stages, feedback legs via a
   4052 mux, ×1 bypass; measured), ≈ 24–66 dB total → PIC 12-bit ADC.
-- **Transducer:** 3–4 MHz single-element piezo, separate TX and RX connectors (SMA + U.FL); raw RF A-mode.
+- **Transducer:** 3–4 MHz single-element piezo, TX and RX connectors (SMA + U.FL), separate on v1.1 and joined by R69 (0 Ω) on v1.2;
+  raw RF A-mode.
   The probe used for all measurements is characterised from its S11 in datasheet Annex A
   ([`datasheet/piezo_test/`](datasheet/piezo_test/)).
 - **Add-ons:** CN1 (2×20) breaks out the RP2354A and H6 (2×9) the PIC. From v1.2, **J3** is a 2×3
@@ -67,10 +71,12 @@ The v1.1 silkscreen carries the project QR code where v1.2 has the OSHWA mark.*
 
 | Path | What's there |
 |------|--------------|
-| [`hardware/`](hardware/) | KiCad project of the current board (`minUS.kicad_pro`, minus v1.1), [`production/`](hardware/production/) JLCPCB outputs (Gerbers zip, BOM, positions), 3D renders + [`render_3d.py`](hardware/render_3d.py). |
+| [`hardware/`](hardware/) | KiCad project of the current design (`minUS.kicad_pro`, minus v1.2; the built v1.1 is in the git history, commit `f61a323`), [`production/`](hardware/production/) JLCPCB outputs (Gerbers zip, BOM, positions), full parts list [`minUS_bom.csv`](hardware/minUS_bom.csv) (`make_bom.py`), 3D renders + [`render_3d.py`](hardware/render_3d.py). |
 | [`firmware/`](firmware/README.md) | `rp2354/` (pico-sdk) and `pic32/` (XC-DSC) sources, **built images committed** in `*/build/`, [`VERSIONS.md`](firmware/VERSIONS.md). |
 | [`python/`](python/README.md) | `minus` Python library (one method per CLI command, firmware-sync check, offline tests) + step-by-step [notebooks](python/notebooks/). |
-| [`datasheet/`](datasheet/) | Product datasheet rev 0.3 (LaTeX source, generated values/figures, [`minus-datasheet.pdf`](datasheet/minus-datasheet.pdf)); [`piezo_test/`](datasheet/piezo_test/) = test-probe S11 (Annex A). |
+| [`datasheet/`](datasheet/) | Product datasheet rev 0.4 (v1.2 design, v1.1 measurements; LaTeX source, generated values/figures, [`minus-datasheet.pdf`](datasheet/minus-datasheet.pdf)); [`piezo_test/`](datasheet/piezo_test/) = test-probe S11 (Annex A). |
+| [`assembly.md`](assembly.md) | From this repository to a working device: order or solder, flash, test, connect the probe (v1.2). |
+| [`SAFETY.md`](SAFETY.md) | Safety notice: hazards, what has not been measured, rules for use on people. |
 | [`docs/intended-use.md`](docs/intended-use.md) | Intended use (workshop badge, research / education / NDT). |
 | [`docs/costs/`](docs/costs/) | BOM cost sheet ([`cost_bom.xls`](docs/costs/cost_bom.xls)). |
 | [`docs/bench/`](docs/bench/) | Bench campaigns: raw captures, capture/analysis scripts and a README per campaign (pulse-echo, gain, noise, pattern correction, datasheet, [E3 comb-phase jitter](docs/bench/2026-11-19-jitter/)). |
@@ -81,6 +87,15 @@ The v1.1 silkscreen carries the project QR code where v1.2 has the OSHWA mark.*
 Earlier material (the requirements and trade studies, the survey of comparable systems,
 reference designs, the devkit and intermediate boards, and source PDFs) was removed on
 2026-11-19 to keep the tree focused. It is still in the git history before that date.
+
+## Assembly
+
+minus is a single PCB with no mechanical assembly. Send [`hardware/production/`](hardware/production/) (Gerbers, BOM, placement) to a PCB
+assembly service: 4 layers, 1.6 mm. Parts the service does not stock (check U9, RF3 and RF22) can be supplied to it or soldered by
+hand. Then flash the board (see [Flash and test](#flash-and-test)) and connect a probe to TX or RX; R69 joins them on v1.2.
+
+**Step by step, from this repository to a first echo: [`assembly.md`](assembly.md)** (JLCPCB order, hand soldering, flashing, board tests,
+probe). Every part has a manufacturer and part number in [`hardware/minUS_bom.csv`](hardware/minUS_bom.csv).
 
 ## Getting started
 
@@ -103,7 +118,7 @@ takes the `.uf2` over its USB bootloader, and then programs the PIC itself.
    <https://packs.download.microchip.com/>. The `.atpack` is a zip: unpack it to
    `~/microchip/packs/PIC32AK-GC_DFP/1.1.53/`. MPLAB X can also install it (*Tools → Packs*).
 
-No Microchip programmer and no MPLAB X are needed: board v1.1 has **no ICSP / Tag-Connect header**,
+No Microchip programmer and no MPLAB X are needed: the board (v1.1 and v1.2) has **no ICSP / Tag-Connect header**,
 and the RP2354A is the only PIC programmer (`pic flash`, bit-banged ICSP on GPIO21/22/24). A recovery
 ICSP header for the next revision is listed in [`TODO_HARDWARE.md`](TODO_HARDWARE.md).
 
@@ -156,7 +171,8 @@ The full list is in the datasheet errata; the ones that matter when you use the 
 - **ADC slow lock (E2):** detected on the PIC; `pe` and `acq` re-shoot automatically.
 - **Frame rate:** the capture crosses the RP↔PIC SPI link in 5.7 ms; a full 4095-sample `pe` takes ~31 ms end to end from
   Python (~23 A-lines/s in the live viewer, ~36/s with the on-PIC envelope). The 4052 gain switch costs ~17 µs per TGC step.
-- **TX and RX are separate nets:** a single-element probe on one connector needs an external tee for now.
+- **TX and RX are separate nets on v1.1:** a single-element probe needs an external tee. v1.2 joins them with R69 (0 Ω, fitted
+  by default; remove it for separate TX and RX probes).
 
 ## Keeping firmware and Python in sync
 

@@ -3003,6 +3003,28 @@
 				)
 			)
 		)
+		(property "MPN" "BAV99,215"
+			(at 133.35 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 133.35 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fd9cb65c-92f2-4727-8ea7-88deec2e0556")
 		)
@@ -3087,7 +3109,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 250.19 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -3199,7 +3221,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 107.95 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -3313,7 +3335,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "XFCN(兴飞)"
+		(property "Manufacturer" "XFCN"
 			(at 55.88 127 0)
 			(hide yes)
 			(show_name no)
@@ -3500,7 +3522,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "VISHAY(威世)"
+		(property "Manufacturer" "Vishay"
 			(at 231.14 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -3689,7 +3711,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Yageo"
 			(at 171.45 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -3876,6 +3898,28 @@
 				)
 			)
 		)
+		(property "MPN" "BAV99,215"
+			(at 219.71 66.04 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 219.71 66.04 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e6258e47-b8b3-4bff-9f2a-a48fb23697aa")
 		)
@@ -4038,7 +4082,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "TE Connectivity(泰科电子)"
+		(property "Manufacturer" "TE Connectivity"
 			(at 82.55 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -4355,7 +4399,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 158.75 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -4467,7 +4511,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 184.15 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -4582,7 +4626,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "NXP(恩智浦)"
+		(property "Manufacturer" "NXP"
 			(at 187.96 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -4784,7 +4828,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "VISHAY(威世)"
+		(property "Manufacturer" "Vishay"
 			(at 101.6 149.86 0)
 			(hide yes)
 			(show_name no)

@@ -32,3 +32,4 @@ These files are not covered by the table above and keep their own licenses:
   device startup code).
 
 minus is **not a medical device**. It is intended for research, education and non-destructive testing only.
+See the safety notice, [`SAFETY.md`](SAFETY.md).

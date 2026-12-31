@@ -8,7 +8,10 @@ the sha.
 
 ## Pending
 
-- (none)
+- datasheet rev 0.4: v1.2 design (not built), v1.1 measurements; §6.1 changes v1.1 → v1.2, RX rating with R69, errata status, v1.2 renders, J1/J2 removed; README, firmware README, intended-use, TODO_HARDWARE, CLAUDE.md, skill and memory updated to match
+- `assembly.md` (repo → order or hand assembly → flash → test → first echo, with v1.2 board tests) + README "Assembly" section, safety notice `SAFETY.md` + datasheet section
+- hardware: `Manufacturer` + `MPN` on all 122 parts (schematic + PCB, from LCSC); `hardware/make_bom.py` → `minUS_bom.csv` with probe and cables
+- silkscreen: SW1 marked RST, USR BTN next to SW3 (owner); JLC outputs re-exported; all renders and the GIF regenerated
 
 ## Committed
 

@@ -12817,7 +12817,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "ABM8-272-T3"
+		(property "MPN" "ABM8-272-T3"
 			(at 196.85 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -12828,7 +12828,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "ABRACON"
+		(property "Manufacturer" "Abracon"
 			(at 196.85 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -12959,7 +12959,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "FRC0402F22R0TS"
+		(property "MPN" "FRC0402F22R0TS"
 			(at 250.19 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -12970,7 +12970,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FOJAN(富捷)"
+		(property "Manufacturer" "FOJAN"
 			(at 250.19 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -13369,7 +13369,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FH(风华)"
+		(property "Manufacturer" "Fenghua (FH)"
 			(at 163.83 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -13483,7 +13483,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "CC0402FRNPO9BN150"
+		(property "MPN" "CC0402FRNPO9BN150"
 			(at 209.55 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -13494,7 +13494,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Yageo"
 			(at 209.55 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -13850,7 +13850,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "FRC0402J330 TS"
+		(property "MPN" "FRC0402J330 TS"
 			(at 328.93 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -13861,7 +13861,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FOJAN(富捷)"
+		(property "Manufacturer" "FOJAN"
 			(at 328.93 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -14062,7 +14062,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "DIODES(美台)"
+		(property "Manufacturer" "TECH PUBLIC"
 			(at 125.73 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -14187,7 +14187,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "TS-1088-AR02016"
+		(property "MPN" "TS-1088-AR02016"
 			(at 260.35 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -14198,7 +14198,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "XUNPU(讯普)"
+		(property "Manufacturer" "XUNPU"
 			(at 260.35 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -14323,7 +14323,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0402B104K500CT"
+		(property "MPN" "0402B104K500CT"
 			(at 349.25 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -14334,7 +14334,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Walsin(华新科)"
+		(property "Manufacturer" "Walsin"
 			(at 349.25 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -14459,7 +14459,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "GRM155C61E475ME15D"
+		(property "MPN" "GRM155C61E475ME15D"
 			(at 232.41 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -14470,7 +14470,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "muRata(村田)"
+		(property "Manufacturer" "Murata"
 			(at 232.41 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -14595,7 +14595,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 345.44 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -14708,7 +14708,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "XKB Connection(中国星坤)"
+		(property "Manufacturer" "XKB Connection"
 			(at 378.46 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -15013,7 +15013,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "FRC0402F22R0TS"
+		(property "MPN" "FRC0402F22R0TS"
 			(at 250.19 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -15024,7 +15024,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FOJAN(富捷)"
+		(property "Manufacturer" "FOJAN"
 			(at 250.19 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -15226,7 +15226,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 349.25 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -15340,7 +15340,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0402B104K500CT"
+		(property "MPN" "0402B104K500CT"
 			(at 358.14 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -15351,7 +15351,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Walsin(华新科)"
+		(property "Manufacturer" "Walsin"
 			(at 358.14 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -15554,7 +15554,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 162.56 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -15667,7 +15667,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "韩国韩荣"
+		(property "Manufacturer" "Korean Hroparts"
 			(at 44.45 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -15900,7 +15900,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0402B104K500CT"
+		(property "MPN" "0402B104K500CT"
 			(at 363.22 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -15911,7 +15911,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Walsin(华新科)"
+		(property "Manufacturer" "Walsin"
 			(at 363.22 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -16036,7 +16036,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "FRC0402F1001TS"
+		(property "MPN" "FRC0402F1001TS"
 			(at 232.41 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -16047,7 +16047,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FOJAN(富捷)"
+		(property "Manufacturer" "FOJAN"
 			(at 232.41 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -16325,7 +16325,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Amicc(欧密格光电)"
+		(property "Manufacturer" "Amicc"
 			(at 45.72 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -16445,7 +16445,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "FRC0402F1001TS"
+		(property "MPN" "FRC0402F1001TS"
 			(at 209.55 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -16456,7 +16456,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FOJAN(富捷)"
+		(property "Manufacturer" "FOJAN"
 			(at 209.55 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -16580,7 +16580,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SCTF(星通时频)"
+		(property "Manufacturer" "SCTF"
 			(at 55.88 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -16789,7 +16789,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "GRM155C61E475ME15D"
+		(property "MPN" "GRM155C61E475ME15D"
 			(at 222.25 148.59 90)
 			(hide yes)
 			(show_name no)
@@ -16801,7 +16801,7 @@
 				(justify right top)
 			)
 		)
-		(property "Manufacturer" "muRata(村田)"
+		(property "Manufacturer" "Murata"
 			(at 222.25 148.59 90)
 			(hide yes)
 			(show_name no)
@@ -16930,7 +16930,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0402B104K500CT"
+		(property "MPN" "0402B104K500CT"
 			(at 368.3 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -16941,7 +16941,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Walsin(华新科)"
+		(property "Manufacturer" "Walsin"
 			(at 368.3 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -17066,7 +17066,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0402B104K500CT"
+		(property "MPN" "0402B104K500CT"
 			(at 252.73 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -17077,7 +17077,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Walsin(华新科)"
+		(property "Manufacturer" "Walsin"
 			(at 252.73 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -17202,7 +17202,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0402B104K500CT"
+		(property "MPN" "0402B104K500CT"
 			(at 339.09 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -17213,7 +17213,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Walsin(华新科)"
+		(property "Manufacturer" "Walsin"
 			(at 339.09 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -17654,7 +17654,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402JR-075K1L\n"
+		(property "MPN" "RC0402JR-075K1L"
 			(at 64.77 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -17846,7 +17846,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 193.04 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -17960,7 +17960,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "CC0402FRNPO9BN150"
+		(property "MPN" "CC0402FRNPO9BN150"
 			(at 184.15 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -17971,7 +17971,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Yageo"
 			(at 184.15 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -18104,7 +18104,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402JR-075K1L\n"
+		(property "MPN" "RC0402JR-075K1L"
 			(at 64.77 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -18218,7 +18218,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "GRM155C61E475ME15D"
+		(property "MPN" "GRM155C61E475ME15D"
 			(at 262.89 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -18229,7 +18229,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "muRata(村田)"
+		(property "Manufacturer" "Murata"
 			(at 262.89 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -18432,7 +18432,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0402B104K500CT"
+		(property "MPN" "0402B104K500CT"
 			(at 373.38 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -18443,7 +18443,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Walsin(华新科)"
+		(property "Manufacturer" "Walsin"
 			(at 373.38 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -18569,7 +18569,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Raspberry Pi(树莓派)"
+		(property "Manufacturer" "Raspberry Pi"
 			(at 293.37 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -18858,7 +18858,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 93.98 262.89 0)
 			(hide yes)
 			(show_name no)
@@ -19049,7 +19049,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0402B104K500CT"
+		(property "MPN" "0402B104K500CT"
 			(at 353.06 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -19060,7 +19060,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Walsin(华新科)"
+		(property "Manufacturer" "Walsin"
 			(at 353.06 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -19186,7 +19186,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "AOTA-B201610S3R3-101-T"
+		(property "MPN" "AOTA-B201610S3R3-101-T"
 			(at 255.27 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -19197,7 +19197,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "ABRACON"
+		(property "Manufacturer" "Abracon"
 			(at 255.27 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -19553,7 +19553,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0402B104K500CT"
+		(property "MPN" "0402B104K500CT"
 			(at 344.17 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -19564,7 +19564,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Walsin(华新科)"
+		(property "Manufacturer" "Walsin"
 			(at 344.17 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -19844,7 +19844,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 109.22 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -20034,7 +20034,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "TI(德州仪器)"
+		(property "Manufacturer" "Texas Instruments"
 			(at 107.95 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -20259,7 +20259,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "TS-1088-AR02016"
+		(property "MPN" "TS-1088-AR02016"
 			(at 247.65 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -20270,7 +20270,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "XUNPU(讯普)"
+		(property "Manufacturer" "XUNPU"
 			(at 247.65 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -20395,7 +20395,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0402B104K500CT"
+		(property "MPN" "0402B104K500CT"
 			(at 257.81 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -20406,7 +20406,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Walsin(华新科)"
+		(property "Manufacturer" "Walsin"
 			(at 257.81 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -20531,7 +20531,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "GRM155C61E475ME15D"
+		(property "MPN" "GRM155C61E475ME15D"
 			(at 321.31 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -20542,7 +20542,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "muRata(村田)"
+		(property "Manufacturer" "Murata"
 			(at 321.31 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -20667,7 +20667,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "FRC0402F1001TS"
+		(property "MPN" "FRC0402F1001TS"
 			(at 260.35 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -20678,7 +20678,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FOJAN(富捷)"
+		(property "Manufacturer" "FOJAN"
 			(at 260.35 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -20772,6 +20772,11 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "LCSC Part" "C492420"
+			(at 373.38 203.2 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "XFCN"
 			(at 373.38 203.2 0)
 			(hide yes)
 			(effects (font (size 1.27 1.27)))

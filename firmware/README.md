@@ -35,8 +35,21 @@ Other RP pins: GPIO8/9 → U3 (4427 gate driver) → Q2 / Q1 pulser FETs (`pulse
 S0/S1 (gain legs, `gain`); GPIO10–15, 18–20, 26–29, SWD and QSPI → CN1 (2×20) only. SW2 on QSPI_SS = BOOTSEL,
 SW1 = RUN.
 Other PIC pins: RC5 → LED1 (red, R21 330 Ω, heartbeat); RD4 ← SW3 (R20 10 k pull-up); RC0/RC1 (OSC) only reach
-H6, so the PIC **runs on its internal FRC** (8 MHz) through PLL1; op amps OA1 (pins 8–10, also J1) and OA2
-(pins 16–18, also J2), ADC node PIC32_ADC = AD2AN9 pin 4 (R67/R68/C86/C87 filter from OA2OUT, D1 clamp, H6.13).
+H6, so the PIC **runs on its internal FRC** (8 MHz) through PLL1; op amps OA1 (pins 8–10) and OA2
+(pins 16–18), ADC node PIC32_ADC = AD2AN9 pin 4 (R67/R68/C86/C87 filter from OA2OUT, D1 clamp, H6.13).
+
+## Board v1.2 (design only, not built or tested yet)
+
+The table above is unchanged on v1.2 and rp 1.1.9 / pic 1.1.6 need no change. What v1.2 adds around the firmware pins:
+
+| Pin(s) | v1.2 change | For the firmware |
+|--------|-------------|------------------|
+| GPIO9, GPIO8 | R70 10 kΩ pull-up, R71 4.7 kΩ pull-down | pulser idle (8 = 0, 9 = 1) already during reset and boot |
+| GPIO25, GPIO23 | R72, R73 4.7 kΩ pull-downs | gain leg 0 until the firmware drives them |
+| GPIO26 (ADC0) | connected to PIC DACOUT1 (U9 pin 3), H6.16, CN1.37 | keep it a Hi-Z ADC input, pulls off; no command uses it yet |
+| GPIO27, GPIO28 (ADC1/2) | also on J3 (SAO header) pins 5, 6 | free; J3 pins 3, 4 = SDA, SCL (0x30 is the LP5562) |
+
+TX and RX are joined by R69 (0 Ω), so `pe` works with one probe on either connector.
 
 ## How the RP2354 controls the PIC32
 
@@ -47,7 +60,7 @@ H6, so the PIC **runs on its internal FRC** (8 MHz) through PLL1; op amps OA1 (p
    execute CPU instructions / read VISI / write W0-indexed memory. Implemented in `rp2354/pic_icsp.c`
    (bit-banged, ~1.2 MHz; bulk erase §3.1, quadword program §3.3, read §3.5) and exposed as `pic …`. The PIC hex
    is converted by `rp2354/tools/hex2c.py` into `build/pic_image.c` at RP build time. **Working on board 3**
-   (`pic id` → DEVID `0x09DA2053`, `pic flash` + verify). There is no ICSP header on v1.1, so the RP is the
+   (`pic id` → DEVID `0x09DA2053`, `pic flash` + verify). There is no ICSP header on v1.1 or v1.2, so the RP is the
    only way in (recovery header: `TODO_HARDWARE.md`).
 3. **Run time**: UART link for commands (below), **SPI for capture payloads** (proto 11), TRIG/RDY GPIOs, shared I²C (RP is master).
 

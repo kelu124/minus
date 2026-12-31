@@ -41,7 +41,7 @@ Then you are "up and running" with the past discussions and discoveries.
 
 ## Project layout
 
-- `hardware/` — the current board (KiCad project `minUS.*`, board 3 = minus v1.1),
+- `hardware/` — the current design (KiCad project `minUS.*`, minus v1.2, not built yet; the built board 3 = v1.1 is at commit `f61a323`),
   `production/` (JLCPCB outputs), `3dmodels/`, `render_3d.py`. Older boards: git history.
 - `firmware/` — `rp2354/` (pico-sdk) and `pic32/` (XC-DSC) + `VERSIONS.md`.
 - `python/` — `library/minus/` (one `Minus` method per CLI command, parsers, `fwsync` check, offline tests)

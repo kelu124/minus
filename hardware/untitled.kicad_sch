@@ -2910,6 +2910,28 @@
 				)
 			)
 		)
+		(property "MPN" "MIC4427YMM-TR"
+			(at 73.66 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Microchip"
+			(at 73.66 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "6"
 			(uuid "10f90ac5-2b56-4029-b011-193712f84844")
 		)
@@ -3088,7 +3110,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Infineon(英飞凌)"
+		(property "Manufacturer" "Infineon"
 			(at 158.75 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -3206,7 +3228,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 137.16 60.198 0)
 			(hide yes)
 			(show_name no)
@@ -3321,7 +3343,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Infineon(英飞凌)"
+		(property "Manufacturer" "Infineon"
 			(at 157.48 13.97 0)
 			(hide yes)
 			(show_name no)
@@ -3436,7 +3458,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Yageo"
 			(at 135.89 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -3548,7 +3570,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Yageo"
 			(at 135.89 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -4022,7 +4044,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "TE Connectivity(泰科电子)"
+		(property "Manufacturer" "TE Connectivity"
 			(at 203.2 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -4216,7 +4238,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "XFCN(兴飞)"
+		(property "Manufacturer" "XFCN"
 			(at 175.26 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -4405,7 +4427,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 63.5 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -4520,7 +4542,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Yageo"
 			(at 68.58 59.69 0)
 			(hide yes)
 			(show_name no)

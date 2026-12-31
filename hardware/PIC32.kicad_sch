@@ -6311,7 +6311,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 105.41 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -6502,7 +6502,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 403.86 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -6615,7 +6615,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Yageo"
 			(at 422.91 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -6730,7 +6730,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "TS-1088-AR02016"
+		(property "MPN" "TS-1088-AR02016"
 			(at 400.05 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -6741,7 +6741,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "XUNPU(讯普)"
+		(property "Manufacturer" "XUNPU"
 			(at 400.05 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -6866,7 +6866,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 105.41 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -7055,7 +7055,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "VISHAY(威世)"
+		(property "Manufacturer" "Vishay"
 			(at 443.23 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -7246,7 +7246,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Walsin"
 			(at 97.79 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -7257,7 +7257,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0402KRX7R9BB104"
+		(property "MPN" "0402B104K500CT"
 			(at 100.33 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -7360,7 +7360,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 403.86 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -7473,7 +7473,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "XFCN(兴飞)"
+		(property "Manufacturer" "XFCN"
 			(at 283.21 294.64 0)
 			(hide yes)
 			(show_name no)
@@ -7635,7 +7635,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 105.41 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -7749,7 +7749,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Walsin"
 			(at 396.24 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -7760,7 +7760,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0402KRX7R9BB104"
+		(property "MPN" "0402B104K500CT"
 			(at 398.78 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -7861,7 +7861,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "VISHAY(威世)"
+		(property "Manufacturer" "Vishay"
 			(at 299.72 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -8050,7 +8050,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FH(风华)"
+		(property "Manufacturer" "Fenghua (FH)"
 			(at 328.93 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -8239,7 +8239,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "VISHAY(威世)"
+		(property "Manufacturer" "Vishay"
 			(at 439.42 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -8431,7 +8431,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "KENTO"
+		(property "Manufacturer" "Kento"
 			(at 452.12 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -8622,7 +8622,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Walsin"
 			(at 97.79 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -8633,7 +8633,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0402KRX7R9BB104"
+		(property "MPN" "0402B104K500CT"
 			(at 100.33 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -8814,7 +8814,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 412.75 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -9025,7 +9025,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 403.86 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -9371,7 +9371,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 332.74 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -9485,7 +9485,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Walsin"
 			(at 396.24 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -9496,7 +9496,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0402KRX7R9BB104"
+		(property "MPN" "0402B104K500CT"
 			(at 398.78 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -9768,6 +9768,28 @@
 				)
 			)
 		)
+		(property "MPN" "PIC32AK1216GC41048-I/PT"
+			(at 190.5 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Microchip"
+			(at 190.5 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3a891788-c750-4d08-9e0b-026bc44cc2d0")
 		)
@@ -9987,7 +10009,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Walsin"
 			(at 97.79 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -9998,7 +10020,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0402KRX7R9BB104"
+		(property "MPN" "0402B104K500CT"
 			(at 100.33 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -10101,7 +10123,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Walsin"
 			(at 396.24 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -10112,7 +10134,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0402KRX7R9BB104"
+		(property "MPN" "0402B104K500CT"
 			(at 398.78 240.03 0)
 			(hide yes)
 			(show_name no)

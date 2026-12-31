@@ -204,7 +204,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FOJAN(富捷)"
+		(property "Manufacturer" "FOJAN"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -439,7 +439,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0402B104K500CT"
+		(property "MPN" "0402B104K500CT"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -452,7 +452,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Walsin(华新科)"
+		(property "Manufacturer" "Walsin"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -720,7 +720,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Yageo"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1169,7 +1169,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402JR-075K1L\n"
+		(property "MPN" "RC0402JR-075K1L"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1352,7 +1352,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "VISHAY(威世)"
+		(property "Manufacturer" "Vishay"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1585,7 +1585,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1820,7 +1820,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2077,7 +2077,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0402B104K500CT"
+		(property "MPN" "0402B104K500CT"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2090,7 +2090,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Walsin(华新科)"
+		(property "Manufacturer" "Walsin"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2360,7 +2360,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2627,7 +2627,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "TE Connectivity(泰科电子)"
+		(property "Manufacturer" "TE Connectivity"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2908,7 +2908,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Yageo"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3163,7 +3163,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "韩国韩荣"
+		(property "Manufacturer" "Korean Hroparts"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3608,7 +3608,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0402B104K500CT"
+		(property "MPN" "0402B104K500CT"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3621,7 +3621,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Walsin(华新科)"
+		(property "Manufacturer" "Walsin"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3891,7 +3891,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4146,7 +4146,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4379,7 +4379,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Yageo"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4624,7 +4624,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "DIODES(美台)"
+		(property "Manufacturer" "TECH PUBLIC"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4902,7 +4902,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5135,7 +5135,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5370,7 +5370,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5625,7 +5625,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5860,7 +5860,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0402B104K500CT"
+		(property "MPN" "0402B104K500CT"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5873,7 +5873,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Walsin(华新科)"
+		(property "Manufacturer" "Walsin"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6156,7 +6156,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "GRM155C61E475ME15D"
+		(property "MPN" "GRM155C61E475ME15D"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6169,7 +6169,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "muRata(村田)"
+		(property "Manufacturer" "Murata"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6449,7 +6449,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SCTF(星通时频)"
+		(property "Manufacturer" "SCTF"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6729,7 +6729,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0402B104K500CT"
+		(property "MPN" "0402B104K500CT"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6742,7 +6742,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Walsin(华新科)"
+		(property "Manufacturer" "Walsin"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7010,7 +7010,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "FRC0402F22R0TS"
+		(property "MPN" "FRC0402F22R0TS"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7023,7 +7023,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FOJAN(富捷)"
+		(property "Manufacturer" "FOJAN"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7281,7 +7281,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Infineon(英飞凌)"
+		(property "Manufacturer" "Infineon"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7540,7 +7540,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FOJAN(富捷)"
+		(property "Manufacturer" "FOJAN"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7773,7 +7773,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Yageo"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8026,6 +8026,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "925cdb3c-0b2a-4d66-965f-3e87320958ce")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "XFCN"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a6b05a2e-0be6-485e-802c-65803f18fdcc")
 			(effects
 				(font
 					(size 1 1)
@@ -8349,7 +8362,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "XFCN(兴飞)"
+		(property "Manufacturer" "XFCN"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8782,7 +8795,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0402B104K500CT"
+		(property "MPN" "0402B104K500CT"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8795,7 +8808,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Walsin(华新科)"
+		(property "Manufacturer" "Walsin"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9266,7 +9279,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FH(风华)"
+		(property "Manufacturer" "Fenghua (FH)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9530,7 +9543,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "TS-1088-AR02016"
+		(property "MPN" "TS-1088-AR02016"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9543,7 +9556,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "XUNPU(讯普)"
+		(property "Manufacturer" "XUNPU"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10249,7 +10262,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "TE Connectivity(泰科电子)"
+		(property "Manufacturer" "TE Connectivity"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10528,7 +10541,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "FRC0402J330 TS"
+		(property "MPN" "FRC0402J330 TS"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10541,7 +10554,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FOJAN(富捷)"
+		(property "Manufacturer" "FOJAN"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10789,7 +10802,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11117,6 +11130,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5328b0a3-ea52-4f2e-9557-db866d80a77d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "BAV99,215"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "529b50e8-e5ff-499e-96a1-653c54ce8496")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "45794405-1540-4860-9086-8cba03e72736")
 			(effects
 				(font
 					(size 1 1)
@@ -11490,7 +11529,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11747,7 +11786,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Walsin"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11760,7 +11799,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0402KRX7R9BB104"
+		(property "MPN" "0402B104K500CT"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12002,7 +12041,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "FRC0402F1001TS"
+		(property "MPN" "FRC0402F1001TS"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12015,7 +12054,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FOJAN(富捷)"
+		(property "Manufacturer" "FOJAN"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12261,7 +12300,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "VISHAY(威世)"
+		(property "Manufacturer" "Vishay"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12507,7 +12546,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "XKB Connection(中国星坤)"
+		(property "Manufacturer" "XKB Connection"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13431,7 +13470,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13698,7 +13737,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "NXP(恩智浦)"
+		(property "Manufacturer" "NXP"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13956,7 +13995,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0402B104K500CT"
+		(property "MPN" "0402B104K500CT"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13969,7 +14008,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Walsin(华新科)"
+		(property "Manufacturer" "Walsin"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14239,7 +14278,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14494,7 +14533,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Yageo"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14727,7 +14766,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14960,7 +14999,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15195,7 +15234,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0402B104K500CT"
+		(property "MPN" "0402B104K500CT"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15208,7 +15247,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Walsin(华新科)"
+		(property "Manufacturer" "Walsin"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15478,7 +15517,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Yageo"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15735,7 +15774,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Walsin"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15748,7 +15787,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0402KRX7R9BB104"
+		(property "MPN" "0402B104K500CT"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15992,7 +16031,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Walsin"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16005,7 +16044,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0402KRX7R9BB104"
+		(property "MPN" "0402B104K500CT"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16249,7 +16288,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Walsin"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16262,7 +16301,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0402KRX7R9BB104"
+		(property "MPN" "0402B104K500CT"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16504,7 +16543,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16737,7 +16776,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "VISHAY(威世)"
+		(property "Manufacturer" "Vishay"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16982,7 +17021,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "XFCN(兴飞)"
+		(property "Manufacturer" "XFCN"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17193,7 +17232,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17438,7 +17477,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "XFCN(兴飞)"
+		(property "Manufacturer" "XFCN"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17651,7 +17690,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Yageo"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17906,7 +17945,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Yageo"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18342,7 +18381,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Walsin"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18355,7 +18394,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0402KRX7R9BB104"
+		(property "MPN" "0402B104K500CT"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18599,7 +18638,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "GRM155C61E475ME15D"
+		(property "MPN" "GRM155C61E475ME15D"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18612,7 +18651,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "muRata(村田)"
+		(property "Manufacturer" "Murata"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18892,7 +18931,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Raspberry Pi(树莓派)"
+		(property "Manufacturer" "Raspberry Pi"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19720,7 +19759,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19975,7 +20014,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Yageo"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20210,7 +20249,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "ABM8-272-T3"
+		(property "MPN" "ABM8-272-T3"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20223,7 +20262,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "ABRACON"
+		(property "Manufacturer" "Abracon"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20590,6 +20629,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cf478bf2-8c8f-48d6-93a6-0ad34787f795")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "BAV99,215"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b411f997-b04c-429c-a6b1-80e9fb54365a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "93e5a45f-d71f-48c7-956d-138b546cf548")
 			(effects
 				(font
 					(size 1 1)
@@ -21409,7 +21474,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21642,7 +21707,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FH(风华)"
+		(property "Manufacturer" "Fenghua (FH)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22187,7 +22252,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "AOTA-B201610S3R3-101-T"
+		(property "MPN" "AOTA-B201610S3R3-101-T"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22200,7 +22265,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "ABRACON"
+		(property "Manufacturer" "Abracon"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22435,7 +22500,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Walsin"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22448,7 +22513,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0402KRX7R9BB104"
+		(property "MPN" "0402B104K500CT"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22690,7 +22755,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22923,7 +22988,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Yageo"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23156,7 +23221,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23590,7 +23655,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -24024,7 +24089,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "FRC0402F1001TS"
+		(property "MPN" "FRC0402F1001TS"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -24037,7 +24102,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FOJAN(富捷)"
+		(property "Manufacturer" "FOJAN"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -24283,7 +24348,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Yageo"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -24529,7 +24594,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "KENTO"
+		(property "Manufacturer" "Kento"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -24820,7 +24885,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Walsin"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -24833,7 +24898,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0402KRX7R9BB104"
+		(property "MPN" "0402B104K500CT"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -25077,7 +25142,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -25334,7 +25399,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0402B104K500CT"
+		(property "MPN" "0402B104K500CT"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -25347,7 +25412,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Walsin(华新科)"
+		(property "Manufacturer" "Walsin"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -25615,7 +25680,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "VISHAY(威世)"
+		(property "Manufacturer" "Vishay"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -25863,7 +25928,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402JR-075K1L\n"
+		(property "MPN" "RC0402JR-075K1L"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26046,7 +26111,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Yageo"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26281,7 +26346,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26536,7 +26601,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26769,7 +26834,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "JSMSEMI(杰盛微)"
+		(property "Manufacturer" "JSMSEMI"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27002,7 +27067,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "LX(灵星芯微)"
+		(property "Manufacturer" "Lingxing (LX)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27482,7 +27547,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Yageo"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27717,7 +27782,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Walsin"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27730,7 +27795,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0402KRX7R9BB104"
+		(property "MPN" "0402B104K500CT"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27972,7 +28037,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28207,7 +28272,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "HRE(芯声)"
+		(property "Manufacturer" "HRE"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28464,7 +28529,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28719,7 +28784,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28954,7 +29019,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "CC0402FRNPO9BN150"
+		(property "MPN" "CC0402FRNPO9BN150"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28967,7 +29032,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Yageo"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29237,7 +29302,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "TS-1088-AR02016"
+		(property "MPN" "TS-1088-AR02016"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29250,7 +29315,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "XUNPU(讯普)"
+		(property "Manufacturer" "XUNPU"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29496,7 +29561,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "VISHAY(威世)"
+		(property "Manufacturer" "Vishay"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29731,7 +29796,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Walsin"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29744,7 +29809,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0402KRX7R9BB104"
+		(property "MPN" "0402B104K500CT"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29986,7 +30051,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30228,6 +30293,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e352ff04-aac4-474f-b1f2-a269f0fadd29")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "MIC4427YMM-TR"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fb710431-b8ec-4139-9346-0bf670e7c084")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Microchip"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e3a0f62a-8d12-423d-a269-e010cfee5b2a")
 			(effects
 				(font
 					(size 1 1)
@@ -30943,7 +31034,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Walsin"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30956,7 +31047,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0402KRX7R9BB104"
+		(property "MPN" "0402B104K500CT"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31272,6 +31363,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a3746e14-b960-40af-85c7-4c35ee3cb925")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "PIC32AK1216GC41048-I/PT"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "08803dae-c8a0-4c68-ace7-ec3f8b4ebb45")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Microchip"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1e695592-f973-4bf3-b155-4786e295cd1d")
 			(effects
 				(font
 					(size 1 1)
@@ -31962,7 +32079,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "TI(德州仪器)"
+		(property "Manufacturer" "Texas Instruments"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -32437,7 +32554,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "CC0402FRNPO9BN150"
+		(property "MPN" "CC0402FRNPO9BN150"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -32450,7 +32567,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Yageo"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -32730,7 +32847,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Amicc(欧密格光电)"
+		(property "Manufacturer" "Amicc"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -32970,7 +33087,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "FRC0402F22R0TS"
+		(property "MPN" "FRC0402F22R0TS"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -32983,7 +33100,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FOJAN(富捷)"
+		(property "Manufacturer" "FOJAN"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -33231,7 +33348,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "HRE(芯声)"
+		(property "Manufacturer" "HRE"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -33488,7 +33605,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "GRM155C61E475ME15D"
+		(property "MPN" "GRM155C61E475ME15D"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -33501,7 +33618,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "muRata(村田)"
+		(property "Manufacturer" "Murata"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -33771,7 +33888,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34028,7 +34145,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0402B104K500CT"
+		(property "MPN" "0402B104K500CT"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34041,7 +34158,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Walsin(华新科)"
+		(property "Manufacturer" "Walsin"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34311,7 +34428,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34566,7 +34683,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Infineon(英飞凌)"
+		(property "Manufacturer" "Infineon"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34789,7 +34906,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "GRM155C61E475ME15D"
+		(property "MPN" "GRM155C61E475ME15D"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34802,7 +34919,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "muRata(村田)"
+		(property "Manufacturer" "Murata"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35070,7 +35187,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "FRC0402F1001TS"
+		(property "MPN" "FRC0402F1001TS"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35083,7 +35200,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FOJAN(富捷)"
+		(property "Manufacturer" "FOJAN"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35331,7 +35448,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "TS-1088-AR02016"
+		(property "MPN" "TS-1088-AR02016"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35344,7 +35461,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "XUNPU(讯普)"
+		(property "Manufacturer" "XUNPU"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35592,7 +35709,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "Walsin"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35605,7 +35722,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0402KRX7R9BB104"
+		(property "MPN" "0402B104K500CT"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35847,7 +35964,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36207,7 +36324,20 @@
 		)
 	)
 	(gr_text "USR\nBTN"
-		(at 122.75 108.1375 0)
+		(at 89.04 88.48 0)
+		(layer "F.SilkS")
+		(uuid "bb95f52e-79dc-4e89-b32b-6e8bb8ff1e76")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "RST"
+		(at 122.8 107 0)
 		(layer "F.SilkS")
 		(uuid "821ba715-b8f1-4f56-80b5-aba9858c9e0e")
 		(effects

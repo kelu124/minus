@@ -1,0 +1,6 @@
+Item,Qty,Value,Manufacturer,MPN,Assembly,Notes
+Probe,1,"Single-element piezo probe, 1-7 MHz (reference: 3.3 MHz, ~50 ohm)",not specified,not specified,separate,"Reference probe: ""BiVi piezo"", datasheet Annex A. Its maker and part number are not recorded in this repo."
+Probe cable,1,"50 ohm coax pigtail, U.FL (IPEX MHF1) plug to the probe's own connector",not specified,not specified,separate,"One is enough on v1.2 (R69 fitted). Not needed if the probe plugs into RF3/RF22 (SMA)."
+USB cable,1,"USB-C to host, data-capable",not specified,not specified,separate,Charge-only cables do not work.
+Standoffs,4,"M2 standoff + screw (holes 2.2 mm, plated pads)",not specified,not specified,optional,H1-H4.
+Coupling gel,1,Ultrasound gel (or water for bench targets),not specified,not specified,consumable,No echo without it.

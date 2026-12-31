@@ -2,6 +2,8 @@
 
 Completed work items, newest first. Each line: `YYYY-MM-DD — what was done`.
 
+- 2026-12-31: `assembly.md` + README "Assembly" section (incl. v1.2 board tests), `SAFETY.md`, manufacturer + MPN fields on all parts, full parts list `hardware/minUS_bom.csv`.
+- 2026-12-31: **datasheet rev 0.4** on the v1.2 design (measurements still v1.1, no v1.2 board built), README / firmware README / intended-use / TODO_HARDWARE updated to v1.2; J1/J2 probe sockets removed from the datasheet (on neither board).
 - 2026-11-23: notebook `05_envbp_filter.ipynb` (offline envbp simulation on recorded shots, raw RF behind the envelope) + datasheet rev 0.3a (sim vs firmware figure/table, 23 taps); cost_bom.xls committed; node_modules/ + root package*.json ignored, pre-commit guard.
 - 2026-11-22: last stale-docs pass — memory status lines (0007/0008/0013/0014/0018/0020), removed-folder notes, bench paths, link check; resume hook now injects current firmware rows instead of the devkit bench state.
 - 2026-11-22: stale-docs sweep (README, intended-use, python/firmware READMEs, skill, memory index, notebook 04) + workshop notebook `00_acquisition_101.ipynb` for complete beginners (executed on board 3).

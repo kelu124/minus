@@ -1,8 +1,8 @@
 # TODO_HARDWARE — changes for the next board revision
 
-**Current board:** minus v1.1 ("board 3"), KiCad project in [`hardware/`](hardware/),
-firmware rp 1.1.9 / pic 1.1.6. Items below come from the bench bring-up (session logs in `docs/claude/log/`,
-campaigns in `docs/bench/2026-11-19-*`), the datasheet errata (E1–E11, `datasheet/minus-datasheet.pdf`) and the
+**Built board:** minus v1.1 ("board 3"). **Current design:** v1.2, KiCad project in [`hardware/`](hardware/), not built yet.
+Firmware rp 1.1.9 / pic 1.1.6. Items below come from the bench bring-up (session logs in `docs/claude/log/`,
+campaigns in `docs/bench/2026-11-19-*`), the datasheet errata (E1–E12, `datasheet/minus-datasheet.pdf`) and the
 design reviews (repo memory `docs/claude/memory/0014`, `0016`, `0017`, `0020`).
 
 Legend: **[must]** blocks a function or an order · **[should]** works today with a workaround · **[nice]** convenience.
@@ -18,6 +18,9 @@ has been built or tested yet.
   elsewhere, pre-order or hand-solder. U3 is now MIC4427YMM-TR (C144222, 88 in stock; C152165 had 6), U6 now C23380830 (84181; C51118
   had 0): schematic + PCB done 2026-12-20, JLC outputs re-exported (owner) and checked the same day. Re-check stock at order time. U3 fallback:
   TC4427AEOA713 (C20551, SOIC-8, footprint change).
+- **[should] U6 supplier (found 2026-12-31):** C23380830, chosen on 2026-12-20 as "the same MPN", is made by **TECH PUBLIC**, not Diodes Inc.
+  The original, C51118, is back in stock (JLC 16 548 on 2026-12-31). Decide before ordering; the 6.5 V / 600 mA ratings in the datasheet are
+  those of the Diodes part. After a change: re-export, then `python3 hardware/make_bom.py`.
 - **[should] In1 GND plane slots (review 2026-11-21, re-checked 2026-12-15):** `TRANSDUCER` (R69 → H10, 22.5 mm) and `+3V3_DVDD` (R70 feed,
   18.5 mm, crossed by SPI_CLK/CS/MOSI on F.Cu) are routed on In1.Cu, a solid GND plane → move to B.Cu. Also remove the two
   0.1 mm In1 stubs on Net-(U9-RP38/PWM4L/RC5) near (107.5, 93.6).
@@ -25,6 +28,13 @@ has been built or tested yet.
 - **[should] DRC:** the two silkscreen QR codes cause all 17 remaining clearance errors (DRC 2026-12-15) — keep one, on a clear area.
   Delete the dangling stubs on OA2OUT, PIC32_ADC, AVDD; enlarge the C5 reference text.
 - **[nice] J3 silkscreen:** the "3.3V" label touches the pin-1 corner of the outline (cosmetic).
+
+## Safety (use on people, `SAFETY.md`)
+
+- **[should] Measure** acoustic output (hydrophone), leakage current through the probe and probe surface temperature. None has been done.
+- **[should] TX fault protection:** no DC-blocking capacitor on TX and no hardware limit on the pulse length, so a stuck Q1 puts +5 V DC on the
+  probe (up to 0.5 W into 50 Ω). Options: series capacitor, one-shot limit, current limit.
+- **[nice] USB isolation** (external isolator, or on the board).
 
 ## Signal chain
 
@@ -75,6 +85,7 @@ has been built or tested yet.
 
 ### In the v1.2 design files (`hardware/`)
 
+- **[nice] Button labels (owner, 2026-12-31):** SW1 is now marked RST and "USR BTN" is next to SW3 (it was next to SW1). JLC outputs re-exported.
 - **[must] U3 = MIC4427YMM (LCSC C152165) — done in the design files 2026-11-21:** schematic (value, datasheet, LCSC),
   PCB footprint fields and `hardware/production/bom.csv` now say MIC4427YMM / C152165 (was TC4427AEUA713 / C628548, out
   of stock). Same MSOP-8 footprint and pin order. Datasheet E9.
